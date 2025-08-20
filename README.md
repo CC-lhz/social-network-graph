@@ -10,9 +10,9 @@
 后端使用Java Spring Boot框架提供API支持，处理数据存储和业务逻辑。
 
 ## 技术栈
-- 前端：React/Vue (根据实际使用的框架)
+- 前端：Vue3
 - 后端：Java Spring Boot
-- 数据库：MySQL/MongoDB (根据实际使用的数据库)
+- 数据库：MySQL
 
 ## 安装与运行
 
